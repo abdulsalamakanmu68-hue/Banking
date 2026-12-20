@@ -5,9 +5,9 @@ function PayBillsPage({ onBack, onLogout, onNavigate, onTransfer, onZelle, onWir
         <button type="button" onClick={onBack}>
           Pay & Transfer
         </button>
-        <h1>Pay dick</h1>
+        <h1>Pay Bills</h1>
         <button type="button" onClick={onLogout}>
-          Log outtttt
+          Log out
         </button>
       </header>
 

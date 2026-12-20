@@ -67,10 +67,10 @@ export default function Trade({ onBack, onLogout, onNavigate }) {
           Deposit Checks
         </button>
         <button type="button" onClick={() => onNavigate('research')}>
-          Research
+          Researchhhh
         </button>
         <button type="button" className="active">
-          Trade
+          Tradeeeee
         </button>
       </nav>
 
